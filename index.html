@@ -1,1 +1,53 @@
-hello world
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>haii kiaraa</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://images.unsplash.com/photo-1599270613570-a620f2e59f75?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D); background-size: fixed;"
+class="flex justify-center h-screen items-center">
+
+
+    <div class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-lg shadow-yellow-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80" id="halaman">
+        <h1 class="text-3xl">HAAIIII</h1>
+        <h1 class="text-2xl text-yellow-500 animate__animated animate__pulse animate__infinite">kiara dilaputri anjani</h1>
+        <button class="p-2 bg-yellow-600 text-white rounded-xl hover:bg-yellow-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="hal2()">click here pretty girl</button>
+    </div>
+    
+    <script>
+    let halaman = document.getElementById("halaman");
+    function hal2(){
+halaman.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__zoomIn">sebenarnya dari apa kau diciptakan?
+        senyummu seolah membawaku kepada indahnya surga dan teduh wajahmu selalu menenangkan hatiku.
+        kurasa saat tuhan menciptakan ragamu,ia sedang dalam senang senangnya.
+        terimakasih kuucapkan kepada sang seniman yang menciptakan mahakarya paling indah,berbentuk dirimu.
+    </h1>
+    <button class="p-2 bg-yellow-600 text-white rounded-xl hover:bg-yellow-900 transition ease-in w-full animate__animated animate__delay-0,5s animate__zoomIn" onclick="hal3()">click again ra...</button>`;
+    }
+    function hal3(){
+        halaman.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__zoomIn">ada banyak hal darimu yang kusukai ra.
+        senyummu,kecantikanmu,bahkan hal sesederhana ketika kamu menyapaku lebih dulu.
+        maka dari itu,jaga dirimu baik baik,ya.
+        jangan sampai suatu hari kamu berubah manjadi ubur-ubur.sebab aku tidak tahu bagaimana cara menyayangimu di dalam aquarium.
+    </h1>
+    <button class="p-2 bg-yellow-600 text-white rounded-xl hover:bg-yellow-900 transition ease-in w-full animate__animated animate__delay-0,5s animate__zoomIn" onclick="hal4()">once again hihii</button>`;
+    } 
+    function hal4(){
+        halaman.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+        kutanya kepada rembulan yang bersinar tepat diatas kepalamu,"kenapa malam ini sinarmu tak seterang malam tadi,wahai rembulan?"lalu ia berkata lirih sambil tersipu,"aku malu memancarkan cahaya di depan orang yang lebih indah dariku,dan sejujurnya,akupun kalah terang oleh senyumannya.yaa orang itu adalah kiara dilaputri anjani".
+    </h1> <button class="p-2 bg-slate-600 text-white rounded-xl hover:bg-slate-900 transition ease-in w-full animate__animated animate__delay-0,5s animate__zoomIn" onclick="refresh()">ke awal lagi..</button>`;
+    }
+    function refresh(){
+        location.reload();
+    }
+    </script>
+    
+</body>
+
+</html>
